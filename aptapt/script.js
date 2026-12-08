@@ -369,6 +369,7 @@ function drawImmersive(c,s,r,dt){
    }
   
    
+
   }else{c.fillStyle='#abb3ab';for(const side of [0,1]){const x=side?w:0,dir=side?-1:1;c.beginPath();c.moveTo(x,h);c.lineTo(x,h-28*unit);c.quadraticCurveTo(x+dir*23*unit,h-19*unit,x+dir*35*unit,h);c.closePath();c.fill();}}
 
 
